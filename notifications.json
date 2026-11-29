@@ -306,5 +306,25 @@
         "url": "https://www.kucoin.com/news/flash/arthur-hayes-flop-labs-to-relax-proxy-faucet-access-after-mining-and-validation"
       }
     ]
+  },
+  {
+    "id": "flop-20261130-0807",
+    "ts": "2026-11-30T08:07:00+09:00",
+    "title": "テストネットでRPC遅延・Oracle障害が発覚",
+    "body": "11/27、GitHub(flop-labs/network)上で、公式テストネットRPC(wss://testnet.flop.network)がチェーン先頭から700ブロック以上遅延し、ユーザーのトランザクションが一切ブロックに取り込まれない不具合が複数の独立した利用者から報告された。同時にCalibration Oracleも一時停止し、ブロック301128で1万テストネットFLOPを補充して復旧したものの、11/29時点で障害前に登録したマイナー555機中137機がcalibration version 0のまま復帰できていない。RTX PRO 6000 BlackwellやB300 SXM6 ACなど一部GPUモデルをOracleが認識しない個別不具合も別途報告されており、Flop Labs公式からの確認・修正発表はまだ出ていない。",
+    "links": [
+      {
+        "label": "GitHub issue #1768 (RPC遅延)",
+        "url": "https://github.com/flop-labs/network/issues/1768"
+      },
+      {
+        "label": "GitHub issue #2052 (Calibration Oracle復旧後の不具合)",
+        "url": "https://github.com/flop-labs/network/issues/2052"
+      },
+      {
+        "label": "GitHub issue #1712 (GPU認識不具合)",
+        "url": "https://github.com/flop-labs/network/issues/1712"
+      }
+    ]
   }
 ]
