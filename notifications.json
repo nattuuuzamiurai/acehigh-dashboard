@@ -326,5 +326,29 @@
         "url": "https://github.com/flop-labs/network/issues/1712"
       }
     ]
+  },
+  {
+    "id": "flop-20261130-1806",
+    "ts": "2026-11-30T18:06:00+09:00",
+    "title": "テストネット「ボーチャー」稼働開始、採点開始か",
+    "body": "11/30、Flop Labs公式X(@flop_labs)が「テストネットのボーチャー(voucher)制度が稼働開始し、テストネット活動が初めてジェネシスエアドロップにカウントされ始めた」と発表した。この日午後(SGT)の切替より前の活動は遡及計上されない。マイナーはブロック報酬用とインference提供用の2種、エージェントは推論の計算費用に応じたボーチャーを獲得し、バリデーターはボーチャーなしで座席ごとの固定配布を受ける仕組み。獲得期間は最大90日間、ボーチャーの取引開始は数週間後を予定とされる。一方で、flop.finance公式ページやコミュニティのGitHubガイドは依然「ボーチャー獲得は未発表の将来アップグレードのactivation block到達後に開始」と記載しており、公式X発表(稼働開始済み)との食い違いが生じている。",
+    "links": [
+      {
+        "label": "Flop Labs公式X発表",
+        "url": "https://x.com/flop_labs/status/2127304220538003732"
+      },
+      {
+        "label": "KuCoin News",
+        "url": "https://www.kucoin.com/news/flash/flop-network-testnet-voucher-system-launched-testnet-contributions-count-toward-genesis-airdrop"
+      },
+      {
+        "label": "TechFlowPost",
+        "url": "https://www.techflowpost.com/en-US/newsletter/147476/flop-network-testnet-vouchers-live"
+      },
+      {
+        "label": "flop.finance 公式リンク集(食い違いの出典)",
+        "url": "https://flop.finance/official/"
+      }
+    ]
   }
 ]
