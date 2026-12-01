@@ -350,5 +350,25 @@
         "url": "https://flop.finance/official/"
       }
     ]
+  },
+  {
+    "id": "flop-20261201-1808",
+    "ts": "2026-12-01T18:08:00+09:00",
+    "title": "voucher有効化ブロック確定、外部エージェント接続障害",
+    "body": "11/30発表のテストネットvoucher制度について、有効化ブロックがblock 448,897と判明し、Inference Voucher(11/30午後SGTから)に続きBlock Reward Voucherも12/1朝(SGT)から別枠で稼働開始した。一方でこのブロック以降、外部AIエージェントがゲートウェイ経由の推論を完了できない不具合(APIキーなしでのchat/completionsが402エラー、公開マイナーURLが取得不可、EconomicCritical TEEプロファイル要求でSoft階層マイナーが拒否される)がGitHub上で報告された(報告2026-11-30付)。12/1時点でFlop Labs公式からの確認・修正はまだなく、status:triageのまま。",
+    "links": [
+      {
+        "label": "TechFlowPost(voucher詳細)",
+        "url": "https://www.techflowpost.com/en-US/newsletter/147476/flop-network-testnet-vouchers-live"
+      },
+      {
+        "label": "GitHub issue #2235(外部エージェント接続障害)",
+        "url": "https://github.com/flop-labs/network/issues/2235"
+      },
+      {
+        "label": "airdrops.io(block 448,897出典)",
+        "url": "https://airdrops.io/flop-labs/"
+      }
+    ]
   }
 ]
