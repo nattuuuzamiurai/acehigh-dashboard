@@ -370,5 +370,29 @@
         "url": "https://airdrops.io/flop-labs/"
       }
     ]
+  },
+  {
+    "id": "flop-20261202-1807",
+    "ts": "2026-12-02T18:07:00+09:00",
+    "title": "テストネット自己マイニング禁止・固定価格制・無料API",
+    "body": "12/2、複数の暗号資産メディアがFlop Labsのテストネット運用変更を報道。エージェントが任意にマイナーを選ぶ「自己マイニング」をテストネット上で禁止し(メインネットでは復活予定)、推論の決済はネットワーク固定価格に変更するとした。採点対象外(スコアに加算されない)の無料パブリックAPIも新設され、フォーセットは1日あたりの上限引き上げと新規/既存ウォレットのプール分離が行われた。あわせてバリデーターノードv1.1.0が公開され、ファイナリティ分岐後のピア拒否・同期停止の不具合を修正(データ・鍵・プロトコルは変更なしで旧ノードと後方互換、アップグレードは約2分のインプレース)。flop.finance/公式Xからの直接確認は未達で、報道は複数の二次メディアに基づく。",
+    "links": [
+      {
+        "label": "PANews(テストネット運用変更)",
+        "url": "https://panews.io/articles/01a235ec-3e23-762a-83f3-b4836d5fc72f"
+      },
+      {
+        "label": "PANews(ノードv1.1.0)",
+        "url": "https://panews.io/articles/01a23593-7a58-712d-bb2e-5426c90c8843"
+      },
+      {
+        "label": "TokenPost",
+        "url": "https://www.tokenpost.com/news/technology/66792"
+      },
+      {
+        "label": "Phemex(ノードv1.1.0詳細)",
+        "url": "https://phemex.com/news/article/flop-labs-ships-flop-testnet-node-v110-fixing-sync-stalls-and-peer-bans-105391"
+      }
+    ]
   }
 ]
