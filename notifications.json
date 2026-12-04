@@ -394,5 +394,29 @@
         "url": "https://phemex.com/news/article/flop-labs-ships-flop-testnet-node-v110-fixing-sync-stalls-and-peer-bans-105391"
       }
     ]
+  },
+  {
+    "id": "flop-20261204-1807",
+    "ts": "2026-12-04T18:07:00+09:00",
+    "title": "新アプリ「Flop Chat」公開、だが認証登録に不具合",
+    "body": "Flop Labsが12/2の発表の一環で、ブラウザでパスキーウォレット作成・モデルとのチャット・Agent認証(credential)取得ができる新アプリ「Flop Chat」を公開した。しかしGitHub上の複数報告によると、テストネットのゲートウェイenrollmentが無効化されflop agent credentialコマンドでAPIキーが発行されない状態が続いており、ウォレット接続後にモデル選択が「Wallet model unavailable」のまま固まる不具合や、少額保有ユーザーが新規チャット/リフィルを開始できない不具合も確認されている。12/4時点でFlop Labs公式からの不具合確認・修正発表は出ていない。",
+    "links": [
+      {
+        "label": "PANews(Flop Chat発表を含む12/2運用変更報道)",
+        "url": "https://panews.io/articles/01a235ec-3e23-762a-83f3-b4836d5fc72f"
+      },
+      {
+        "label": "GitHub issue #2514(enrollment無効化報告)",
+        "url": "https://github.com/flop-labs/network/issues/2514"
+      },
+      {
+        "label": "GitHub issue #2383(FLOP Chat用ゲートウェイキー不足報告)",
+        "url": "https://github.com/flop-labs/network/issues/2383"
+      },
+      {
+        "label": "GitHub issue #2669(Wallet model unavailable不具合)",
+        "url": "https://github.com/flop-labs/network/issues/2669"
+      }
+    ]
   }
 ]
