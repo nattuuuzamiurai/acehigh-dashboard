@@ -418,5 +418,25 @@
         "url": "https://github.com/flop-labs/network/issues/2669"
       }
     ]
+  },
+  {
+    "id": "flop-20261206-0810",
+    "ts": "2026-12-06T08:10:00+09:00",
+    "title": "テストネット新ランタイムでfee急騰、ボーチャー獲得に影響か",
+    "body": "12/4にテストネットへ適用されたランタイム更新(1014047)で、取引手数料を自動調整する倍率(nextFeeMultiplier)が最大約790倍まで急騰する不具合が発生し、大多数のマイナー/エージェントがregisterSessionEvidence等の処理で手数料不足エラー(1010)に陥り、推論セッションやフォーセットのリフィルが行えなくなった。同日中に緊急修正版(1014048)が2回適用されたと報告されているが、12/5時点でもGitHub上には手数料倍率(171〜345倍等)によりマイナー/エージェントが詰まっているという報告が多数続いている。この件はFlop Labs公式X・flop.financeでの確認はまだ無く、GitHub(flop-labs/network)上の技術者報告のみで未確定。ボーチャー獲得期間中の出来事のため、エアドロップ採点への影響が懸念される。",
+    "links": [
+      {
+        "label": "GitHub issue #2787(fee multiplier 790.88x、1014048修正の報告)",
+        "url": "https://github.com/flop-labs/network/issues/2787"
+      },
+      {
+        "label": "GitHub issue #2772(ランタイム1014047後にマイナーが変更すべき5点)",
+        "url": "https://github.com/flop-labs/network/issues/2772"
+      },
+      {
+        "label": "GitHub issue #2931(12/5時点、手数料倍率でマイナーが詰まる例)",
+        "url": "https://github.com/flop-labs/network/issues/2931"
+      }
+    ]
   }
 ]
