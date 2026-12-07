@@ -438,5 +438,29 @@
         "url": "https://github.com/flop-labs/network/issues/2931"
       }
     ]
+  },
+  {
+    "id": "flop-20261208-0807",
+    "ts": "2026-12-08T08:07:00+09:00",
+    "title": "fee倍率バグ、3日以上未解決のまま大量報告に拡大",
+    "body": "12/6通知で報じたランタイム1014047由来の手数料倍率(nextFeeMultiplier)急騰バグが、12/7時点でも公式の修正発表なく継続。GitHub(flop-labs/network)上では「fee multiplier」関連の報告が数百件規模に膨らみ、倍率は100〜800倍相当と報告されるものも多数あり、失敗したチャンネルopenで手数料だけ失われた分の補償を求める声も出ている。一件(#2810)は12/7夜に報告者個人の環境で手数料が下がり自然解消したと報告されたが、Flop Labs公式による原因説明・恒久修正の発表はなく、根本原因とされる「channel open前の手数料上限」「失敗時の手数料返金なし」の2点も未解決のGitHub issueとして残っている。ボーチャー獲得期間中の事象のため、エアドロップ採点への影響は依然不明。",
+    "links": [
+      {
+        "label": "GitHub issue #2810(12/7 closed、個別ケースの経緯)",
+        "url": "https://github.com/flop-labs/network/issues/2810"
+      },
+      {
+        "label": "GitHub issue #3104(claim queue full、倍率100〜800倍との報告)",
+        "url": "https://github.com/flop-labs/network/issues/3104"
+      },
+      {
+        "label": "GitHub issue #3116(fee消失分の補償要求)",
+        "url": "https://github.com/flop-labs/network/issues/3116"
+      },
+      {
+        "label": "GitHub flop-labs/network issues検索(\"fee multiplier\")",
+        "url": "https://github.com/flop-labs/network/issues?q=fee+multiplier"
+      }
+    ]
   }
 ]
