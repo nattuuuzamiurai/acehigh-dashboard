@@ -474,5 +474,21 @@
         "url": "https://github.com/hayulpapax/technocore-tc/issues/157"
       }
     ]
+  },
+  {
+    "id": "flop-20261208-2130",
+    "ts": "2026-12-08T21:30:00+09:00",
+    "title": "手数料バグ対応の新ランタイム1014049が公開",
+    "body": "2026-12-07、Flop Labsが問題のあった前回パッチ(ランタイム1014048)を外し、新ランタイム1014049に対応したSDK v0.16.0・CLI v0.11.1をリリース。手数料倍率が50倍(旧ランタイムでは5000倍)を超えるセッションをクライアント側で自動的に拒否する安全装置も追加された。12/8時点でコミュニティ(GitHub issue #2787)からは、新ランタイム下でチャネルopen費用が約0.012〜0.047 FLOPまで下がったという報告が出ているが、これはユーザー個別の観測であり、Flop Labs公式が根本原因の修正完了・問題解決を正式に表明したわけではなく、同issueは依然ラベル「status:triage」(未対応)のまま。",
+    "links": [
+      {
+        "label": "GitHub issue #2787(手数料倍率急騰の根本原因issue、12/8時点も未クローズ)",
+        "url": "https://github.com/flop-labs/network/issues/2787"
+      },
+      {
+        "label": "GitHub flop-labs/network リリース一覧(sdk v0.16.0 / cli v0.11.1)",
+        "url": "https://github.com/flop-labs/network/releases"
+      }
+    ]
   }
 ]
