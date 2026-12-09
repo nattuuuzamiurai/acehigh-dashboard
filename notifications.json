@@ -490,5 +490,25 @@
         "url": "https://github.com/flop-labs/network/releases"
       }
     ]
+  },
+  {
+    "id": "flop-20261209-1807",
+    "ts": "2026-12-09T18:07:00+09:00",
+    "title": "手数料バグ、新ランタイムで沈静化と報道も不安定性残る",
+    "body": "2026-12-08〜09、KuCoinやChainCatcher等の報道が、新ランタイム1014049の適用により取引手数料に上限(キャップ)が設定され、水準がほぼ平常に戻ったと伝えた。合わせてバリデーター参加時の不具合も解消されたと報じられている。一方でGitHub(flop-labs/network issue #3246、12/8作成)は、ランタイム切替ブロック(1024893)前後で手数料が大幅に下がったことを実測データで示しつつも、切替との正確な因果関係は未確定としており、他の報告では手数料乗数が1日のうちに1倍〜1500倍超まで変動し、DA(データ可用性)提出失敗により推論セッションの決済ができない新たな不具合も指摘されている。Flop Labs公式(X/flop.finance)による根本原因修正完了の一次ソースでの確認はまだ得られておらず、改善の方向性は報じられているが完全解決とは言い切れない。",
+    "links": [
+      {
+        "label": "KuCoin: Flop Testnet Update(手数料キャップ有効化・バリデーター問題解消)",
+        "url": "https://www.kucoin.com/news/flash/flop-testnet-update-transaction-fee-cap-active-validator-joining-issues-fixed"
+      },
+      {
+        "label": "ChainCatcher: Flop testnet update記事",
+        "url": "https://www.chaincatcher.com/en/article/2311261"
+      },
+      {
+        "label": "GitHub issue #3246(ランタイム1014049切替前後の手数料実測データ)",
+        "url": "https://github.com/flop-labs/network/issues/3246"
+      }
+    ]
   }
 ]
