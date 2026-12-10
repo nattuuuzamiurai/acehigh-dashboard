@@ -510,5 +510,25 @@
         "url": "https://github.com/flop-labs/network/issues/3246"
       }
     ]
+  },
+  {
+    "id": "flop-20261211-0810",
+    "ts": "2026-12-11T08:10:00+09:00",
+    "title": "手数料バグ修正、公式が改善持続を初確認",
+    "body": "Flop Labs公式Xが2026-12-09、手数料急騰バグの修正(ランタイム1014049、12/8早朝適用)から約36時間にわたり、手数料が旧水準より90%以上低い状態を維持したと発表しました。これまで二次メディア報道のみだった改善の持続性について、公式による一次確認が得られたのは今回が初めてです。一方でGitHub上では、手数料乗数が依然大きく変動しDA(データ可用性)提出失敗により推論セッションの決済ができないという別の不具合報告も続いており、完全な正常化とは言い切れない状況です。",
+    "links": [
+      {
+        "label": "CoinGabbar: Flop Testnet Update — Fees Stay 90% Below Old Level",
+        "url": "https://www.coingabbar.com/en/flop-testnet-update-fees-drop-90-percent"
+      },
+      {
+        "label": "KuCoin News: Flop Testnet Updates — Fee Cap Active, Validator Joining Issues Fixed",
+        "url": "https://www.kucoin.com/news/flash/flop-testnet-updates-transaction-fee-cap-active-validator-joining-issues-fixed"
+      },
+      {
+        "label": "GitHub issue #3272(DA提出失敗で決済不能の新規報告)",
+        "url": "https://github.com/flop-labs/network/issues/3272"
+      }
+    ]
   }
 ]
