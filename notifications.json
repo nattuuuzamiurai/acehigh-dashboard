@@ -586,5 +586,29 @@
         "url": "https://www.techflowpost.com/en-US/newsletter/150339/floplabs-validator-grace-period-ends-mainnet-seat-ranking-rewards"
       }
     ]
+  },
+  {
+    "id": "flop-20261221-1810",
+    "ts": "2026-12-21T18:10:00+09:00",
+    "title": "テストネットのマイナー報酬が稼働開始、初回分配12/22",
+    "body": "Flop Labsがテストネットでマイナー向けブロック報酬の正式な支払いを開始したと複数メディアが報じました。ブロック高1,729,879(12月21日UTC午前0時42分頃)から稼働し、1サイクル86,400ブロック(約33時間)ごとにブロック報酬の75%が検証済み稼働量に応じてマイナーへ自動分配され、MinerBlockRewardボーチャーも発行されます。初回分配はブロック高1,814,400、12月22日17:30(UTC+8、日本時間18:30)に予定されています。タイムアウトチャネルや強制/一方的決済、自分自身のチャネルへの決済は対象外とされ、一部報道では開始時刻の表記(UTC午前0時21分 vs 0時42分)に食い違いがあります。",
+    "links": [
+      {
+        "label": "KuCoin News",
+        "url": "https://www.kucoin.com/news/flash/flop-testnet-launches-miner-block-rewards-first-distribution-expected-on-dec-22"
+      },
+      {
+        "label": "TokenPost",
+        "url": "https://www.tokenpost.com/news/technology/79273"
+      },
+      {
+        "label": "ChainCatcher",
+        "url": "https://www.chaincatcher.com/en/article/2314432"
+      },
+      {
+        "label": "PANews",
+        "url": "https://panews.io/articles/01a29664-c076-7106-ad16-ad85487c25db"
+      }
+    ]
   }
 ]
