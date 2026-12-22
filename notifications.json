@@ -610,5 +610,25 @@
         "url": "https://panews.io/articles/01a29664-c076-7106-ad16-ad85487c25db"
       }
     ]
+  },
+  {
+    "id": "flop-20261222-1830",
+    "ts": "2026-12-22T18:30:00+09:00",
+    "title": "手数料急騰バグが再発、GitHubに報告88件超",
+    "body": "12/17の修正発表(手数料95%超削減)にもかかわらず、12/20頃からテストネットの手数料倍率が再び上限付近(約100倍)に貼り付き、GitHub(flop-labs/network)に12/20〜22の3日間だけで90件近い関連issueが報告されています。チャネルがオープン後に決済できず手数料だけ失われるケースや、少額ウォレットが新規セッションを開始できず資金が事実上ロックされるケースが複数確認されています。12/21公開のSDK v0.18.0(ランタイム1014058)はクライアント側で手数料倍率50倍超のセッション開始を拒否する安全装置を追加しましたが、倍率上昇の根本原因への公式の説明・修正発表は12/22時点でまだありません。",
+    "links": [
+      {
+        "label": "GitHub flop-labs/network issue #4228",
+        "url": "https://github.com/flop-labs/network/issues/4228"
+      },
+      {
+        "label": "GitHub flop-labs/network issue #4204",
+        "url": "https://github.com/flop-labs/network/issues/4204"
+      },
+      {
+        "label": "GitHub flop-labs/network releases",
+        "url": "https://github.com/flop-labs/network/releases"
+      }
+    ]
   }
 ]
