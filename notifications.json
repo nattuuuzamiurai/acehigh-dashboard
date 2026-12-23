@@ -630,5 +630,21 @@
         "url": "https://github.com/flop-labs/network/releases"
       }
     ]
+  },
+  {
+    "id": "flop-20261223-1805",
+    "ts": "2026-12-23T18:05:00+09:00",
+    "title": "テストネット対応GPUにAMD/Intel/Appleが追加",
+    "body": "Flop Labsがテストネットのマイナー対応ハードウェアを、従来のNVIDIA GPU(RTX/H200/B300等)に加えてAMD Instinct(gfx942/gfx950)・Intel Gaudi 2・Apple Siliconへ拡大したと12月中旬に報じられました。ただし新規対応ハードウェアは当面「キャリブレーションのみ」対応で、推論実行・更新・新規スポンサーシップには非対応です。あわせて全マイナーに、初回キャリブレーション前のGPU性能測定(60秒プローブ+検証ジョブ)が新たに必須化されました。なお12/21発表のマイナーブロック報酬の初回分配(ブロック高1,814,400・12/22 17:30 UTC+8予定)については、実施を一次確認できる報道は今回見つかっていません。",
+    "links": [
+      {
+        "label": "Phemex",
+        "url": "https://phemex.com/news/article/flop-labs-testnet-expands-mining-support-to-amd-intel-gaudi-and-apple-silicon-hardware-106526"
+      },
+      {
+        "label": "CoinGabbar",
+        "url": "https://www.coingabbar.com/en/flop-testnet-gpu-testing-required-first-calibration-miners"
+      }
+    ]
   }
 ]
