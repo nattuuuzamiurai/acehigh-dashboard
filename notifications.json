@@ -666,5 +666,29 @@
         "url": "https://www.kucoin.com/news/flash/flop-testnet-launches-miner-block-rewards-first-distribution-expected-on-dec-22"
       }
     ]
+  },
+  {
+    "id": "flop-20261226-0805",
+    "ts": "2026-12-26T08:05:00+09:00",
+    "title": "手数料バグ再燃継続、請求ルールの具体像が初報道",
+    "body": "12/4以降繰り返し再発している手数料倍率急騰バグが12/25時点でも約100倍に貼り付いたままで、マイナーの最低エスクローが6〜60 FLOPへ高騰しフォーセット付与の少額エージェントが実質締め出される新たな問題がGitHubで報告されました(Flop Labs公式の修正発表なし)。同日公開のCLI v0.14.0は、バリデーター登録時の手数料失効への部分対処(1 FLOPチップ付与)を追加しています。一方、複数の暗号資産メディア(Flop Labs公式の一次確認は未達)が、一般ユーザー向け請求方法について『テストネットで3 FLOP消費→メインネットで1 FLOP解除』という変換比率と、上位1,000バリデーターの配分はメインネットのステーキング担保として初回半減期後まで解除されないという仕組みを初めて報じました。ジェネシス配分44億FLOPの内訳(マイナー/エージェント/バリデーター各12億+準備金8億等)やスナップショット時期『2027年2月下旬』という暫定目標も報じられていますが、いずれも報道ベースで情報源間の数値は一致していません。",
+    "links": [
+      {
+        "label": "GitHub issue #4486 (flop-labs/network)",
+        "url": "https://github.com/flop-labs/network/issues/4486"
+      },
+      {
+        "label": "GitHub Releases (flop-labs/network)",
+        "url": "https://github.com/flop-labs/network/releases"
+      },
+      {
+        "label": "TechFlow: FLOP airdrop locked until spend",
+        "url": "https://www.techflowpost.com/en-US/article/35624/flop-airdrop-locked-until-spend"
+      },
+      {
+        "label": "CoinGabbar: Flop Labs Voucher Launch (Testnet Rules and Airdrop Eligibility)",
+        "url": "https://www.coingabbar.com/en/flop-labs-voucher-launch-testnet-rules-and-airdrop-eligibility"
+      }
+    ]
   }
 ]
