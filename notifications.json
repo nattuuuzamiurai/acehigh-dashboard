@@ -646,5 +646,25 @@
         "url": "https://www.coingabbar.com/en/flop-testnet-gpu-testing-required-first-calibration-miners"
       }
     ]
+  },
+  {
+    "id": "flop-20261225-1810",
+    "ts": "2026-12-25T18:10:00+09:00",
+    "title": "初回マイナーブロック報酬の配布完了を複数メディアが確認",
+    "body": "12/21発表のスケジュール通り、FLOPテストネット初回のマイナーブロック報酬配布サイクル(ブロック高1,814,400、12/22 17:30 UTC+8予定)が実施され、複数メディアが12/23時点で検証済み稼働量に応じた報酬配布の完了を報じました。12/23の前回通知では一次確認できていなかった点が今回埋まった形です。配布分はテストトークン(MinerBlockRewardボーチャー)で金銭的価値はなく、メインネットトークンへの転換保証もありません。適格条件・スナップショット日・請求方法については今回も言及がなく、引き続き未発表のままです。",
+    "links": [
+      {
+        "label": "CoinGabbar: First Block Payout Reaches AI Hosts",
+        "url": "https://www.coingabbar.com/en/flop-testnet-miner-rewards-first-block-payout"
+      },
+      {
+        "label": "RootData: 初回マイナー報酬配布報道",
+        "url": "https://www.rootdata.com/news/877124"
+      },
+      {
+        "label": "KuCoin News(配布予定の一次報道)",
+        "url": "https://www.kucoin.com/news/flash/flop-testnet-launches-miner-block-rewards-first-distribution-expected-on-dec-22"
+      }
+    ]
   }
 ]
