@@ -690,5 +690,29 @@
         "url": "https://www.coingabbar.com/en/flop-labs-voucher-launch-testnet-rules-and-airdrop-eligibility"
       }
     ]
+  },
+  {
+    "id": "flop-20261229-1805",
+    "ts": "2026-12-29T18:05:00+09:00",
+    "title": "手数料補填とエアドロップ基準を公式説明、利用量最高値",
+    "body": "12/25、Flop Labsが手数料不足に陥っていた約3,000人のマイナーへ手数料補填用のテストFLOPを配布し、『テストFLOP残高はボーチャー(エアドロップ)獲得量に影響しない、ボーチャーはテストネット上の実活動量に応じて付与される』と公式に明言しました。さらに12/27、テストネットのAI推論決済量がローンチ以来の単日最高値を記録し決済成功率は97%超に達したと複数メディアが報道、マイナーはGPU較正アップグレードツール0.2.8の実行、バリデーターはCLI 0.14.0へのアップデートが必要とされています。次の施策として1ブロックあたりのAIセッション数増加による手数料引き下げ等が予告されました。",
+    "links": [
+      {
+        "label": "cryptonews.net: Flop Labs miner test FLOP top-up",
+        "url": "https://cryptonews.net/news/altcoins/33948681/"
+      },
+      {
+        "label": "ChainCatcher: Flop testnet daily high settlement",
+        "url": "https://www.chaincatcher.com/en/article/2315878"
+      },
+      {
+        "label": "PANews: Flop Testnet AI Workload Hits Single-Day High",
+        "url": "https://panews.io/articles/01a2bbb7-82c2-74d1-ba24-1d8384dcb34c"
+      },
+      {
+        "label": "KuCoin News: Flop Testnet AI Workload",
+        "url": "https://www.kucoin.com/news/flash/flop-testnet-ai-workload-hits-daily-high-settlement-success-rate-exceeds-97"
+      }
+    ]
   }
 ]
