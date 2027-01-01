@@ -79,10 +79,10 @@
       "finishedAt": "2026-11-12T15:54:25.477Z"
     }
   },
-  "updatedAt": "2027-01-01T15:50:51.736Z",
+  "updatedAt": "2027-01-01T16:03:37.356Z",
   "usage": {
-    "todayInputTokens": 18,
-    "todayOutputTokens": 26535,
-    "asOf": "2027-01-01T15:50:51.736Z"
+    "todayInputTokens": 36,
+    "todayOutputTokens": 39355,
+    "asOf": "2027-01-01T16:03:37.356Z"
   }
 }
