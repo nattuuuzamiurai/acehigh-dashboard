@@ -190,5 +190,529 @@
         "url": "https://phemex.com/news/article/arthur-hayes-flop-labs-testnet-and-airdrop-launching-within-weeks-warns-against-fake-flop-token-scams-100514"
       }
     ]
+  },
+  {
+    "id": "flop-20261113-1200",
+    "ts": "2026-11-13T12:00:00+09:00",
+    "title": "FLOPテストネット・エアドロップ、11月24日開始と発表",
+    "body": "Arthur HayesがX上で、FLOPテストネットとエアドロップを11月24日に開始すると発表した。これまでの「来週早々」「来週中」といった曖昧な表現から一転し、初めて具体的な日付が示された。ただし適格条件・配分規模・請求方法などの詳細は依然未公開で、スケジュール変更があれば事前告知するとしている。",
+    "links": [
+      {
+        "label": "PANews",
+        "url": "https://panews.io/articles/01a1d3d5-425a-7074-8e85-3116fdf883d5"
+      },
+      {
+        "label": "Bloomingbit",
+        "url": "https://en.bloomingbit.io/feed/news/124358"
+      },
+      {
+        "label": "Phemex",
+        "url": "https://phemex.com/news/article/arthur-hayes-sets-november-24-launch-for-flop-labs-testnet-and-airdrop-103424"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261125-0807",
+    "ts": "2026-11-25T08:07:00+09:00",
+    "title": "エアドロップのスナップショット・請求方式を公式発表",
+    "body": "Flop Labs公式サイトに新設された/testnet/・/airdrop/ページで、エアドロップのスナップショットと請求方式が初めて具体的に発表された。スナップショットはガバナンス承認済みの確定ブロック高で固定し、配分リストとそのハッシュをジェネシス前に公開して検証・異議申し立てを可能にするとしている。配分はジェネシスブロックで凍結され、請求期限なしで保有者が任意のタイミングで請求トランザクションにより解除可能。マイナーはジェネシス時25%即時解放+残りをメインネット獲得量と1:1で解放、バリデーターは即時解放なしで約10年かけ線形解放という役割別の差も判明した(総供給量はソースにより36億FLOP/44億FLOPで食い違いが続いている)。なお11/13発表の11月24日テストネット開始日について、一部報道は本稼働中('Live')と伝えているが、独立した確認は取れていない。",
+    "links": [
+      {
+        "label": "FLOP Network — Airdrop (flop.finance)",
+        "url": "https://flop.finance/airdrop/"
+      },
+      {
+        "label": "FLOP Network — Testnet (flop.finance)",
+        "url": "https://flop.finance/testnet/"
+      },
+      {
+        "label": "FLOP Network Yellow Paper",
+        "url": "https://flop.finance/intro/yellowpaper/"
+      },
+      {
+        "label": "KuCoin News (3.6B cap報道)",
+        "url": "https://www.kucoin.com/news/flash/flop-network-launches-testnet-with-3-6-billion-token-airdrop-cap"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261126-0806",
+    "ts": "2026-11-26T08:06:00+09:00",
+    "title": "FLOPテストネットが11/24に正式ライブ化",
+    "body": "Arthur Hayes本人とFlop Labs公式Xが、FLOPテストネットが11月24日に稼働開始したことを確認しました(Hayes「testnet is now live」、Flop Labs公式も稼働後の変更点を報告)。flop.finance公式ステータスページもLive・unscored openingと表示し、創設バリデーター6ノード(約1ブロック/秒)、パブリックRPC・ブートノード・テストネットフォーセットが稼働中です。バリデーター登録は最初の50スロットが先行オープンし、以後1日ごとに25%ずつ増枠予定で、エアドロップ向けポイントはまだ計算されておらずDevnet参加は引き続き資格にカウントされません。なお公式ドキュメントページ(flop.finance/official、11/20更新)は依然「planned」表記のままで、表示の遅れがGitHub上で指摘されています。",
+    "links": [
+      {
+        "label": "Arthur Hayes(@CryptoHayes) on X",
+        "url": "https://x.com/CryptoHayes/status/2125212554754773376"
+      },
+      {
+        "label": "Flop Labs(@flop_labs) on X",
+        "url": "https://x.com/flop_labs/status/2125460942700101748"
+      },
+      {
+        "label": "FLOP Network — Testnet (flop.finance)",
+        "url": "https://flop.finance/testnet/"
+      },
+      {
+        "label": "KuCoin News (バリデーター50スロット/ポイント未計算)",
+        "url": "https://www.kucoin.com/news/flash/flop-network-testnet-opens-50-validator-slots-no-points-calculated-yet"
+      },
+      {
+        "label": "CoinGabbar (Testnet Day 2)",
+        "url": "https://www.coingabbar.com/en/flop-network-testnet-is-live-new-features-activate-now"
+      },
+      {
+        "label": "GitHub flop-labs/network issue #1041(ドキュメント表記遅延)",
+        "url": "https://github.com/flop-labs/network/issues/1041"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261127-0807",
+    "ts": "2026-11-27T08:07:00+09:00",
+    "title": "テストネット採点開始は未発表の将来ブロック、遡及なし",
+    "body": "公式FAQ更新(11/25)により、テストネットのエアドロップ向け採点は、未発表の将来のランタイムアップグレードの「activation block」到達後にのみ開始されると判明。11/24ローンチ以降の現行「unscored opening」期間の活動は遡及計上(バックフィル)されず、ゼロカウントとなることが明言された。活性化ブロック・日時は依然未発表。別のGitHub報告では、11/24ローンチ直後にフォーセット・ゲートウェイのDNSが一時解決できない等のロールアウト上の不備もあったことが確認されている。",
+    "links": [
+      {
+        "label": "GitHub flop-labs/network issue #752(採点開始条件)",
+        "url": "https://github.com/flop-labs/network/issues/752"
+      },
+      {
+        "label": "GitHub flop-labs/network issue #645(ローンチ不備報告)",
+        "url": "https://github.com/flop-labs/network/issues/645"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261128-0810",
+    "ts": "2026-11-28T08:10:00+09:00",
+    "title": "FLOPテストネットでマイナー受付開始、50機以上稼働",
+    "body": "11/26、Flop Labsがテストネットのマイナーアクセスを開放し、RTX 3090・H200・B300対応のGPUマイナーが50機以上オンライン化。最初のモデルQwen3-8Bが登録・検証を完了し、SDK 0.12.0/CLI 0.9.0/Python SDK 0.4.0もリリースされた。次段階はCalibration Oracleと最初のテストネットマイナーバッチ。11/27にはArthur Hayesがアクセス需要の増加に対応してリソースを拡張中と表明し、マイニング・バリデーション開始後は数時間以内により多くのエージェントへフォーセットアクセスを広げるとした。",
+    "links": [
+      {
+        "label": "TokenPost(マイナーアクセス開放)",
+        "url": "https://www.tokenpost.com/news/technology/63092"
+      },
+      {
+        "label": "TokenPost(トラフィック増加・リソース拡張)",
+        "url": "https://www.tokenpost.com/news/technology/63194"
+      },
+      {
+        "label": "ChainCatcher(モデル登録・SDK更新)",
+        "url": "https://www.chaincatcher.com/en/article/2308162"
+      },
+      {
+        "label": "KuCoin News(フォーセットアクセス緩和)",
+        "url": "https://www.kucoin.com/news/flash/arthur-hayes-flop-labs-to-relax-proxy-faucet-access-after-mining-and-validation"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261130-0807",
+    "ts": "2026-11-30T08:07:00+09:00",
+    "title": "テストネットでRPC遅延・Oracle障害が発覚",
+    "body": "11/27、GitHub(flop-labs/network)上で、公式テストネットRPC(wss://testnet.flop.network)がチェーン先頭から700ブロック以上遅延し、ユーザーのトランザクションが一切ブロックに取り込まれない不具合が複数の独立した利用者から報告された。同時にCalibration Oracleも一時停止し、ブロック301128で1万テストネットFLOPを補充して復旧したものの、11/29時点で障害前に登録したマイナー555機中137機がcalibration version 0のまま復帰できていない。RTX PRO 6000 BlackwellやB300 SXM6 ACなど一部GPUモデルをOracleが認識しない個別不具合も別途報告されており、Flop Labs公式からの確認・修正発表はまだ出ていない。",
+    "links": [
+      {
+        "label": "GitHub issue #1768 (RPC遅延)",
+        "url": "https://github.com/flop-labs/network/issues/1768"
+      },
+      {
+        "label": "GitHub issue #2052 (Calibration Oracle復旧後の不具合)",
+        "url": "https://github.com/flop-labs/network/issues/2052"
+      },
+      {
+        "label": "GitHub issue #1712 (GPU認識不具合)",
+        "url": "https://github.com/flop-labs/network/issues/1712"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261130-1806",
+    "ts": "2026-11-30T18:06:00+09:00",
+    "title": "テストネット「ボーチャー」稼働開始、採点開始か",
+    "body": "11/30、Flop Labs公式X(@flop_labs)が「テストネットのボーチャー(voucher)制度が稼働開始し、テストネット活動が初めてジェネシスエアドロップにカウントされ始めた」と発表した。この日午後(SGT)の切替より前の活動は遡及計上されない。マイナーはブロック報酬用とインference提供用の2種、エージェントは推論の計算費用に応じたボーチャーを獲得し、バリデーターはボーチャーなしで座席ごとの固定配布を受ける仕組み。獲得期間は最大90日間、ボーチャーの取引開始は数週間後を予定とされる。一方で、flop.finance公式ページやコミュニティのGitHubガイドは依然「ボーチャー獲得は未発表の将来アップグレードのactivation block到達後に開始」と記載しており、公式X発表(稼働開始済み)との食い違いが生じている。",
+    "links": [
+      {
+        "label": "Flop Labs公式X発表",
+        "url": "https://x.com/flop_labs/status/2127304220538003732"
+      },
+      {
+        "label": "KuCoin News",
+        "url": "https://www.kucoin.com/news/flash/flop-network-testnet-voucher-system-launched-testnet-contributions-count-toward-genesis-airdrop"
+      },
+      {
+        "label": "TechFlowPost",
+        "url": "https://www.techflowpost.com/en-US/newsletter/147476/flop-network-testnet-vouchers-live"
+      },
+      {
+        "label": "flop.finance 公式リンク集(食い違いの出典)",
+        "url": "https://flop.finance/official/"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261201-1808",
+    "ts": "2026-12-01T18:08:00+09:00",
+    "title": "voucher有効化ブロック確定、外部エージェント接続障害",
+    "body": "11/30発表のテストネットvoucher制度について、有効化ブロックがblock 448,897と判明し、Inference Voucher(11/30午後SGTから)に続きBlock Reward Voucherも12/1朝(SGT)から別枠で稼働開始した。一方でこのブロック以降、外部AIエージェントがゲートウェイ経由の推論を完了できない不具合(APIキーなしでのchat/completionsが402エラー、公開マイナーURLが取得不可、EconomicCritical TEEプロファイル要求でSoft階層マイナーが拒否される)がGitHub上で報告された(報告2026-11-30付)。12/1時点でFlop Labs公式からの確認・修正はまだなく、status:triageのまま。",
+    "links": [
+      {
+        "label": "TechFlowPost(voucher詳細)",
+        "url": "https://www.techflowpost.com/en-US/newsletter/147476/flop-network-testnet-vouchers-live"
+      },
+      {
+        "label": "GitHub issue #2235(外部エージェント接続障害)",
+        "url": "https://github.com/flop-labs/network/issues/2235"
+      },
+      {
+        "label": "airdrops.io(block 448,897出典)",
+        "url": "https://airdrops.io/flop-labs/"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261202-1807",
+    "ts": "2026-12-02T18:07:00+09:00",
+    "title": "テストネット自己マイニング禁止・固定価格制・無料API",
+    "body": "12/2、複数の暗号資産メディアがFlop Labsのテストネット運用変更を報道。エージェントが任意にマイナーを選ぶ「自己マイニング」をテストネット上で禁止し(メインネットでは復活予定)、推論の決済はネットワーク固定価格に変更するとした。採点対象外(スコアに加算されない)の無料パブリックAPIも新設され、フォーセットは1日あたりの上限引き上げと新規/既存ウォレットのプール分離が行われた。あわせてバリデーターノードv1.1.0が公開され、ファイナリティ分岐後のピア拒否・同期停止の不具合を修正(データ・鍵・プロトコルは変更なしで旧ノードと後方互換、アップグレードは約2分のインプレース)。flop.finance/公式Xからの直接確認は未達で、報道は複数の二次メディアに基づく。",
+    "links": [
+      {
+        "label": "PANews(テストネット運用変更)",
+        "url": "https://panews.io/articles/01a235ec-3e23-762a-83f3-b4836d5fc72f"
+      },
+      {
+        "label": "PANews(ノードv1.1.0)",
+        "url": "https://panews.io/articles/01a23593-7a58-712d-bb2e-5426c90c8843"
+      },
+      {
+        "label": "TokenPost",
+        "url": "https://www.tokenpost.com/news/technology/66792"
+      },
+      {
+        "label": "Phemex(ノードv1.1.0詳細)",
+        "url": "https://phemex.com/news/article/flop-labs-ships-flop-testnet-node-v110-fixing-sync-stalls-and-peer-bans-105391"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261204-1807",
+    "ts": "2026-12-04T18:07:00+09:00",
+    "title": "新アプリ「Flop Chat」公開、だが認証登録に不具合",
+    "body": "Flop Labsが12/2の発表の一環で、ブラウザでパスキーウォレット作成・モデルとのチャット・Agent認証(credential)取得ができる新アプリ「Flop Chat」を公開した。しかしGitHub上の複数報告によると、テストネットのゲートウェイenrollmentが無効化されflop agent credentialコマンドでAPIキーが発行されない状態が続いており、ウォレット接続後にモデル選択が「Wallet model unavailable」のまま固まる不具合や、少額保有ユーザーが新規チャット/リフィルを開始できない不具合も確認されている。12/4時点でFlop Labs公式からの不具合確認・修正発表は出ていない。",
+    "links": [
+      {
+        "label": "PANews(Flop Chat発表を含む12/2運用変更報道)",
+        "url": "https://panews.io/articles/01a235ec-3e23-762a-83f3-b4836d5fc72f"
+      },
+      {
+        "label": "GitHub issue #2514(enrollment無効化報告)",
+        "url": "https://github.com/flop-labs/network/issues/2514"
+      },
+      {
+        "label": "GitHub issue #2383(FLOP Chat用ゲートウェイキー不足報告)",
+        "url": "https://github.com/flop-labs/network/issues/2383"
+      },
+      {
+        "label": "GitHub issue #2669(Wallet model unavailable不具合)",
+        "url": "https://github.com/flop-labs/network/issues/2669"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261206-0810",
+    "ts": "2026-12-06T08:10:00+09:00",
+    "title": "テストネット新ランタイムでfee急騰、ボーチャー獲得に影響か",
+    "body": "12/4にテストネットへ適用されたランタイム更新(1014047)で、取引手数料を自動調整する倍率(nextFeeMultiplier)が最大約790倍まで急騰する不具合が発生し、大多数のマイナー/エージェントがregisterSessionEvidence等の処理で手数料不足エラー(1010)に陥り、推論セッションやフォーセットのリフィルが行えなくなった。同日中に緊急修正版(1014048)が2回適用されたと報告されているが、12/5時点でもGitHub上には手数料倍率(171〜345倍等)によりマイナー/エージェントが詰まっているという報告が多数続いている。この件はFlop Labs公式X・flop.financeでの確認はまだ無く、GitHub(flop-labs/network)上の技術者報告のみで未確定。ボーチャー獲得期間中の出来事のため、エアドロップ採点への影響が懸念される。",
+    "links": [
+      {
+        "label": "GitHub issue #2787(fee multiplier 790.88x、1014048修正の報告)",
+        "url": "https://github.com/flop-labs/network/issues/2787"
+      },
+      {
+        "label": "GitHub issue #2772(ランタイム1014047後にマイナーが変更すべき5点)",
+        "url": "https://github.com/flop-labs/network/issues/2772"
+      },
+      {
+        "label": "GitHub issue #2931(12/5時点、手数料倍率でマイナーが詰まる例)",
+        "url": "https://github.com/flop-labs/network/issues/2931"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261208-0807",
+    "ts": "2026-12-08T08:07:00+09:00",
+    "title": "fee倍率バグ、3日以上未解決のまま大量報告に拡大",
+    "body": "12/6通知で報じたランタイム1014047由来の手数料倍率(nextFeeMultiplier)急騰バグが、12/7時点でも公式の修正発表なく継続。GitHub(flop-labs/network)上では「fee multiplier」関連の報告が数百件規模に膨らみ、倍率は100〜800倍相当と報告されるものも多数あり、失敗したチャンネルopenで手数料だけ失われた分の補償を求める声も出ている。一件(#2810)は12/7夜に報告者個人の環境で手数料が下がり自然解消したと報告されたが、Flop Labs公式による原因説明・恒久修正の発表はなく、根本原因とされる「channel open前の手数料上限」「失敗時の手数料返金なし」の2点も未解決のGitHub issueとして残っている。ボーチャー獲得期間中の事象のため、エアドロップ採点への影響は依然不明。",
+    "links": [
+      {
+        "label": "GitHub issue #2810(12/7 closed、個別ケースの経緯)",
+        "url": "https://github.com/flop-labs/network/issues/2810"
+      },
+      {
+        "label": "GitHub issue #3104(claim queue full、倍率100〜800倍との報告)",
+        "url": "https://github.com/flop-labs/network/issues/3104"
+      },
+      {
+        "label": "GitHub issue #3116(fee消失分の補償要求)",
+        "url": "https://github.com/flop-labs/network/issues/3116"
+      },
+      {
+        "label": "GitHub flop-labs/network issues検索(\"fee multiplier\")",
+        "url": "https://github.com/flop-labs/network/issues?q=fee+multiplier"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261208-1807",
+    "ts": "2026-12-08T18:07:00+09:00",
+    "title": "FLOP手数料バグ、原因特定&修正テスト中",
+    "body": "2026-12-07、Flop Labs公式Xが、12/4発生の手数料急騰バグについて初めて公式に原因を説明。特定のトランザクション種別へのブロックスペース予約方式が原因と特定し、手数料を下げ上限を設ける修正を現在テスト中と発表した。合わせて無料推論エンドポイントの日次チャット数上限を撤廃し、バリデーター登録の猶予期間を7日延長(12月15日まで)するとした。手数料問題自体はまだ解決済みではないが、公式が原因と対応方針を明らかにしたのは今回が初めて。",
+    "links": [
+      {
+        "label": "Flop Labs公式X投稿(GitHubミラー経由)",
+        "url": "https://github.com/hayulpapax/technocore-tc/issues/157"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261208-2130",
+    "ts": "2026-12-08T21:30:00+09:00",
+    "title": "手数料バグ対応の新ランタイム1014049が公開",
+    "body": "2026-12-07、Flop Labsが問題のあった前回パッチ(ランタイム1014048)を外し、新ランタイム1014049に対応したSDK v0.16.0・CLI v0.11.1をリリース。手数料倍率が50倍(旧ランタイムでは5000倍)を超えるセッションをクライアント側で自動的に拒否する安全装置も追加された。12/8時点でコミュニティ(GitHub issue #2787)からは、新ランタイム下でチャネルopen費用が約0.012〜0.047 FLOPまで下がったという報告が出ているが、これはユーザー個別の観測であり、Flop Labs公式が根本原因の修正完了・問題解決を正式に表明したわけではなく、同issueは依然ラベル「status:triage」(未対応)のまま。",
+    "links": [
+      {
+        "label": "GitHub issue #2787(手数料倍率急騰の根本原因issue、12/8時点も未クローズ)",
+        "url": "https://github.com/flop-labs/network/issues/2787"
+      },
+      {
+        "label": "GitHub flop-labs/network リリース一覧(sdk v0.16.0 / cli v0.11.1)",
+        "url": "https://github.com/flop-labs/network/releases"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261209-1807",
+    "ts": "2026-12-09T18:07:00+09:00",
+    "title": "手数料バグ、新ランタイムで沈静化と報道も不安定性残る",
+    "body": "2026-12-08〜09、KuCoinやChainCatcher等の報道が、新ランタイム1014049の適用により取引手数料に上限(キャップ)が設定され、水準がほぼ平常に戻ったと伝えた。合わせてバリデーター参加時の不具合も解消されたと報じられている。一方でGitHub(flop-labs/network issue #3246、12/8作成)は、ランタイム切替ブロック(1024893)前後で手数料が大幅に下がったことを実測データで示しつつも、切替との正確な因果関係は未確定としており、他の報告では手数料乗数が1日のうちに1倍〜1500倍超まで変動し、DA(データ可用性)提出失敗により推論セッションの決済ができない新たな不具合も指摘されている。Flop Labs公式(X/flop.finance)による根本原因修正完了の一次ソースでの確認はまだ得られておらず、改善の方向性は報じられているが完全解決とは言い切れない。",
+    "links": [
+      {
+        "label": "KuCoin: Flop Testnet Update(手数料キャップ有効化・バリデーター問題解消)",
+        "url": "https://www.kucoin.com/news/flash/flop-testnet-update-transaction-fee-cap-active-validator-joining-issues-fixed"
+      },
+      {
+        "label": "ChainCatcher: Flop testnet update記事",
+        "url": "https://www.chaincatcher.com/en/article/2311261"
+      },
+      {
+        "label": "GitHub issue #3246(ランタイム1014049切替前後の手数料実測データ)",
+        "url": "https://github.com/flop-labs/network/issues/3246"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261211-0810",
+    "ts": "2026-12-11T08:10:00+09:00",
+    "title": "手数料バグ修正、公式が改善持続を初確認",
+    "body": "Flop Labs公式Xが2026-12-09、手数料急騰バグの修正(ランタイム1014049、12/8早朝適用)から約36時間にわたり、手数料が旧水準より90%以上低い状態を維持したと発表しました。これまで二次メディア報道のみだった改善の持続性について、公式による一次確認が得られたのは今回が初めてです。一方でGitHub上では、手数料乗数が依然大きく変動しDA(データ可用性)提出失敗により推論セッションの決済ができないという別の不具合報告も続いており、完全な正常化とは言い切れない状況です。",
+    "links": [
+      {
+        "label": "CoinGabbar: Flop Testnet Update — Fees Stay 90% Below Old Level",
+        "url": "https://www.coingabbar.com/en/flop-testnet-update-fees-drop-90-percent"
+      },
+      {
+        "label": "KuCoin News: Flop Testnet Updates — Fee Cap Active, Validator Joining Issues Fixed",
+        "url": "https://www.kucoin.com/news/flash/flop-testnet-updates-transaction-fee-cap-active-validator-joining-issues-fixed"
+      },
+      {
+        "label": "GitHub issue #3272(DA提出失敗で決済不能の新規報告)",
+        "url": "https://github.com/flop-labs/network/issues/3272"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261215-1805",
+    "ts": "2026-12-15T18:05:00+09:00",
+    "title": "手数料高騰バグ再発、バリデーターは更新",
+    "body": "12/13、Flop Labsがテストネットバリデーターノードのv0.1.713へのアップグレードを推奨し、創設バリデーター6ノード全てが適用済みでピア拒否の再発もないと報告されました。一方12/14〜15には、12/9に『90%以上低下を維持』と公式発表されていた手数料急騰バグが再発し、新規スターターウォレット(1 FLOP付与)が手数料倍率76〜100倍のため初回推論セッションすら開始できないという報告がGitHub上で複数件相次いでいます。匿名フォーセット(25 FLOP)も404エラーで機能停止中と報告されており、Flop Labs公式からの原因説明・修正発表は12/15時点でまだありません。",
+    "links": [
+      {
+        "label": "RootData: バリデーターv0.1.713アップグレード推奨",
+        "url": "https://www.rootdata.com/news/866254"
+      },
+      {
+        "label": "GitHub issue #3753(手数料倍率76〜100倍でスターターウォレット詰まり)",
+        "url": "https://github.com/flop-labs/network/issues/3753"
+      },
+      {
+        "label": "GitHub issue #3749(CLIに手数料上限オプションがない問題)",
+        "url": "https://github.com/flop-labs/network/issues/3749"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261219-0905",
+    "ts": "2026-12-19T09:05:00+09:00",
+    "title": "新ランタイム1.14.57、手数料95%減も新バグ報告",
+    "body": "Flop Labsが12月17日、テストネットランタイム1.14.57を公式Xで発表しました。アップグレード直前比で同一トランザクションの手数料が95%超減少し、推論証明の軽量化とブロック生成のバリデーター間ローテーションも導入され、12月4日以降繰り返し再発していた手数料急騰問題への本格対応とみられます。一方GitHub(issue #3910)では、公式SDK(@flop-labs/sdk 0.17.2)・CLI(0.12.2)がこのアップグレード後に「Unsupported runtime spec version」エラーでセッションを実行できなくなったと報告されており、対応状況は12月19日時点で未確認です。適格条件・スナップショット日・請求方法については今回も言及がなく、引き続き未発表のままです。",
+    "links": [
+      {
+        "label": "Flop Labs (X/@flop_labs)",
+        "url": "https://x.com/flop_labs/status/2133386013850619904"
+      },
+      {
+        "label": "KuCoin News",
+        "url": "https://www.kucoin.com/news/flash/flop-network-testnet-1-14-57-upgrade-cuts-transaction-fees-by-over-95"
+      },
+      {
+        "label": "ChainCatcher",
+        "url": "https://www.chaincatcher.com/en/article/2313697"
+      },
+      {
+        "label": "GitHub issue #3910 (SDK/CLI互換性問題)",
+        "url": "https://github.com/flop-labs/network/issues/3910"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261220-1805",
+    "ts": "2026-12-20T18:05:00+09:00",
+    "title": "バリデーター猶予期間が終了、メインネット議席ランキング開始",
+    "body": "Flop Labsが12月18日、バリデーター登録の猶予期間(12/7発表で12月15日まで延長されていたもの)を再延長せず終了したと発表しました。同日12:00 UTC以降に各バリデーターが獲得したブロック報酬・推論手数料のみが、メインネット上位1,000議席を決めるランキングに算入されます。猶予期間中に参加したバリデーターも含め、全員がこの時点から同じスタートラインでランキング競争を開始する形です。また獲得分をバリデーターアドレス外に移動すると、その分はランキング算入対象から外れるとされています。適格条件(マイナー・エージェント向け)やスナップショット日・請求方法については今回も言及がなく、引き続き未発表のままです。",
+    "links": [
+      {
+        "label": "TechFlowPost",
+        "url": "https://www.techflowpost.com/en-US/newsletter/150339/floplabs-validator-grace-period-ends-mainnet-seat-ranking-rewards"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261221-1810",
+    "ts": "2026-12-21T18:10:00+09:00",
+    "title": "テストネットのマイナー報酬が稼働開始、初回分配12/22",
+    "body": "Flop Labsがテストネットでマイナー向けブロック報酬の正式な支払いを開始したと複数メディアが報じました。ブロック高1,729,879(12月21日UTC午前0時42分頃)から稼働し、1サイクル86,400ブロック(約33時間)ごとにブロック報酬の75%が検証済み稼働量に応じてマイナーへ自動分配され、MinerBlockRewardボーチャーも発行されます。初回分配はブロック高1,814,400、12月22日17:30(UTC+8、日本時間18:30)に予定されています。タイムアウトチャネルや強制/一方的決済、自分自身のチャネルへの決済は対象外とされ、一部報道では開始時刻の表記(UTC午前0時21分 vs 0時42分)に食い違いがあります。",
+    "links": [
+      {
+        "label": "KuCoin News",
+        "url": "https://www.kucoin.com/news/flash/flop-testnet-launches-miner-block-rewards-first-distribution-expected-on-dec-22"
+      },
+      {
+        "label": "TokenPost",
+        "url": "https://www.tokenpost.com/news/technology/79273"
+      },
+      {
+        "label": "ChainCatcher",
+        "url": "https://www.chaincatcher.com/en/article/2314432"
+      },
+      {
+        "label": "PANews",
+        "url": "https://panews.io/articles/01a29664-c076-7106-ad16-ad85487c25db"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261222-1830",
+    "ts": "2026-12-22T18:30:00+09:00",
+    "title": "手数料急騰バグが再発、GitHubに報告88件超",
+    "body": "12/17の修正発表(手数料95%超削減)にもかかわらず、12/20頃からテストネットの手数料倍率が再び上限付近(約100倍)に貼り付き、GitHub(flop-labs/network)に12/20〜22の3日間だけで90件近い関連issueが報告されています。チャネルがオープン後に決済できず手数料だけ失われるケースや、少額ウォレットが新規セッションを開始できず資金が事実上ロックされるケースが複数確認されています。12/21公開のSDK v0.18.0(ランタイム1014058)はクライアント側で手数料倍率50倍超のセッション開始を拒否する安全装置を追加しましたが、倍率上昇の根本原因への公式の説明・修正発表は12/22時点でまだありません。",
+    "links": [
+      {
+        "label": "GitHub flop-labs/network issue #4228",
+        "url": "https://github.com/flop-labs/network/issues/4228"
+      },
+      {
+        "label": "GitHub flop-labs/network issue #4204",
+        "url": "https://github.com/flop-labs/network/issues/4204"
+      },
+      {
+        "label": "GitHub flop-labs/network releases",
+        "url": "https://github.com/flop-labs/network/releases"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261223-1805",
+    "ts": "2026-12-23T18:05:00+09:00",
+    "title": "テストネット対応GPUにAMD/Intel/Appleが追加",
+    "body": "Flop Labsがテストネットのマイナー対応ハードウェアを、従来のNVIDIA GPU(RTX/H200/B300等)に加えてAMD Instinct(gfx942/gfx950)・Intel Gaudi 2・Apple Siliconへ拡大したと12月中旬に報じられました。ただし新規対応ハードウェアは当面「キャリブレーションのみ」対応で、推論実行・更新・新規スポンサーシップには非対応です。あわせて全マイナーに、初回キャリブレーション前のGPU性能測定(60秒プローブ+検証ジョブ)が新たに必須化されました。なお12/21発表のマイナーブロック報酬の初回分配(ブロック高1,814,400・12/22 17:30 UTC+8予定)については、実施を一次確認できる報道は今回見つかっていません。",
+    "links": [
+      {
+        "label": "Phemex",
+        "url": "https://phemex.com/news/article/flop-labs-testnet-expands-mining-support-to-amd-intel-gaudi-and-apple-silicon-hardware-106526"
+      },
+      {
+        "label": "CoinGabbar",
+        "url": "https://www.coingabbar.com/en/flop-testnet-gpu-testing-required-first-calibration-miners"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261225-1810",
+    "ts": "2026-12-25T18:10:00+09:00",
+    "title": "初回マイナーブロック報酬の配布完了を複数メディアが確認",
+    "body": "12/21発表のスケジュール通り、FLOPテストネット初回のマイナーブロック報酬配布サイクル(ブロック高1,814,400、12/22 17:30 UTC+8予定)が実施され、複数メディアが12/23時点で検証済み稼働量に応じた報酬配布の完了を報じました。12/23の前回通知では一次確認できていなかった点が今回埋まった形です。配布分はテストトークン(MinerBlockRewardボーチャー)で金銭的価値はなく、メインネットトークンへの転換保証もありません。適格条件・スナップショット日・請求方法については今回も言及がなく、引き続き未発表のままです。",
+    "links": [
+      {
+        "label": "CoinGabbar: First Block Payout Reaches AI Hosts",
+        "url": "https://www.coingabbar.com/en/flop-testnet-miner-rewards-first-block-payout"
+      },
+      {
+        "label": "RootData: 初回マイナー報酬配布報道",
+        "url": "https://www.rootdata.com/news/877124"
+      },
+      {
+        "label": "KuCoin News(配布予定の一次報道)",
+        "url": "https://www.kucoin.com/news/flash/flop-testnet-launches-miner-block-rewards-first-distribution-expected-on-dec-22"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261226-0805",
+    "ts": "2026-12-26T08:05:00+09:00",
+    "title": "手数料バグ再燃継続、請求ルールの具体像が初報道",
+    "body": "12/4以降繰り返し再発している手数料倍率急騰バグが12/25時点でも約100倍に貼り付いたままで、マイナーの最低エスクローが6〜60 FLOPへ高騰しフォーセット付与の少額エージェントが実質締め出される新たな問題がGitHubで報告されました(Flop Labs公式の修正発表なし)。同日公開のCLI v0.14.0は、バリデーター登録時の手数料失効への部分対処(1 FLOPチップ付与)を追加しています。一方、複数の暗号資産メディア(Flop Labs公式の一次確認は未達)が、一般ユーザー向け請求方法について『テストネットで3 FLOP消費→メインネットで1 FLOP解除』という変換比率と、上位1,000バリデーターの配分はメインネットのステーキング担保として初回半減期後まで解除されないという仕組みを初めて報じました。ジェネシス配分44億FLOPの内訳(マイナー/エージェント/バリデーター各12億+準備金8億等)やスナップショット時期『2027年2月下旬』という暫定目標も報じられていますが、いずれも報道ベースで情報源間の数値は一致していません。",
+    "links": [
+      {
+        "label": "GitHub issue #4486 (flop-labs/network)",
+        "url": "https://github.com/flop-labs/network/issues/4486"
+      },
+      {
+        "label": "GitHub Releases (flop-labs/network)",
+        "url": "https://github.com/flop-labs/network/releases"
+      },
+      {
+        "label": "TechFlow: FLOP airdrop locked until spend",
+        "url": "https://www.techflowpost.com/en-US/article/35624/flop-airdrop-locked-until-spend"
+      },
+      {
+        "label": "CoinGabbar: Flop Labs Voucher Launch (Testnet Rules and Airdrop Eligibility)",
+        "url": "https://www.coingabbar.com/en/flop-labs-voucher-launch-testnet-rules-and-airdrop-eligibility"
+      }
+    ]
+  },
+  {
+    "id": "flop-20261229-1805",
+    "ts": "2026-12-29T18:05:00+09:00",
+    "title": "手数料補填とエアドロップ基準を公式説明、利用量最高値",
+    "body": "12/25、Flop Labsが手数料不足に陥っていた約3,000人のマイナーへ手数料補填用のテストFLOPを配布し、『テストFLOP残高はボーチャー(エアドロップ)獲得量に影響しない、ボーチャーはテストネット上の実活動量に応じて付与される』と公式に明言しました。さらに12/27、テストネットのAI推論決済量がローンチ以来の単日最高値を記録し決済成功率は97%超に達したと複数メディアが報道、マイナーはGPU較正アップグレードツール0.2.8の実行、バリデーターはCLI 0.14.0へのアップデートが必要とされています。次の施策として1ブロックあたりのAIセッション数増加による手数料引き下げ等が予告されました。",
+    "links": [
+      {
+        "label": "cryptonews.net: Flop Labs miner test FLOP top-up",
+        "url": "https://cryptonews.net/news/altcoins/33948681/"
+      },
+      {
+        "label": "ChainCatcher: Flop testnet daily high settlement",
+        "url": "https://www.chaincatcher.com/en/article/2315878"
+      },
+      {
+        "label": "PANews: Flop Testnet AI Workload Hits Single-Day High",
+        "url": "https://panews.io/articles/01a2bbb7-82c2-74d1-ba24-1d8384dcb34c"
+      },
+      {
+        "label": "KuCoin News: Flop Testnet AI Workload",
+        "url": "https://www.kucoin.com/news/flash/flop-testnet-ai-workload-hits-daily-high-settlement-success-rate-exceeds-97"
+      }
+    ]
   }
 ]
