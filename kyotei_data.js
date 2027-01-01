@@ -1,5 +1,5 @@
 window.KYOTEI_DATA = {
-  "updated": "2027-01-02 08:00",
+  "updated": "2027-01-02 08:31",
   "today_label": "2027年1月2日",
   "pred_date": "2027/01/02",
   "pred_is_today": true,
@@ -949,13 +949,99 @@ window.KYOTEI_DATA = {
       "is_current": false
     }
   ],
-  "today_preds": [],
+  "today_preds": [
+    {
+      "venue_name": "鳴門",
+      "race_no": "1",
+      "start_time": "08:40",
+      "combo": "1-5-2",
+      "actual_combo": "",
+      "ev": 1.85,
+      "odds": "52.5",
+      "prob_pct": "3.5",
+      "hit": "",
+      "payout": "",
+      "final_odds": "",
+      "actual_ev": null
+    },
+    {
+      "venue_name": "三国",
+      "race_no": "1",
+      "start_time": "08:50",
+      "combo": "1-5-4",
+      "actual_combo": "",
+      "ev": 1.53,
+      "odds": "21.2",
+      "prob_pct": "7.2",
+      "hit": "",
+      "payout": "",
+      "final_odds": "",
+      "actual_ev": null
+    },
+    {
+      "venue_name": "唐津",
+      "race_no": "1",
+      "start_time": "08:55",
+      "combo": "1-5-2",
+      "actual_combo": "",
+      "ev": 1.37,
+      "odds": "25.5",
+      "prob_pct": "5.4",
+      "hit": "",
+      "payout": "",
+      "final_odds": "",
+      "actual_ev": null
+    }
+  ],
   "pred_days": [
     {
       "date_str": "20270102",
       "date_label": "2027/01/02",
       "is_today": true,
-      "preds": []
+      "preds": [
+        {
+          "venue_name": "鳴門",
+          "race_no": "1",
+          "start_time": "08:40",
+          "combo": "1-5-2",
+          "actual_combo": "",
+          "ev": 1.85,
+          "odds": "52.5",
+          "prob_pct": "3.5",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "三国",
+          "race_no": "1",
+          "start_time": "08:50",
+          "combo": "1-5-4",
+          "actual_combo": "",
+          "ev": 1.53,
+          "odds": "21.2",
+          "prob_pct": "7.2",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "唐津",
+          "race_no": "1",
+          "start_time": "08:55",
+          "combo": "1-5-2",
+          "actual_combo": "",
+          "ev": 1.37,
+          "odds": "25.5",
+          "prob_pct": "5.4",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        }
+      ]
     }
   ],
   "weekly_perfs": [
@@ -966,26 +1052,26 @@ window.KYOTEI_DATA = {
       "is_current": true,
       "perf": {
         "1.15": {
-          "bets": 0,
+          "bets": 11,
           "hits": 0,
           "hit_rate": 0.0,
-          "invested": 0,
+          "invested": 1100,
           "returned": 0,
           "roi": -100.0
         },
         "1.2": {
-          "bets": 0,
+          "bets": 6,
           "hits": 0,
           "hit_rate": 0.0,
-          "invested": 0,
+          "invested": 600,
           "returned": 0,
           "roi": -100.0
         },
         "1.3": {
-          "bets": 0,
+          "bets": 6,
           "hits": 0,
           "hit_rate": 0.0,
-          "invested": 0,
+          "invested": 600,
           "returned": 0,
           "roi": -100.0
         }
@@ -1970,7 +2056,83 @@ window.KYOTEI_DATA = {
       "date_str": "20270102",
       "date_label": "2027/01/02",
       "is_today": true,
-      "preds": []
+      "preds": [
+        {
+          "venue_name": "唐津",
+          "race_no": "1",
+          "start_time": "08:55",
+          "combo": "1-2-4",
+          "actual_combo": "",
+          "ev": 0.67,
+          "has_ev": false,
+          "odds": "5.8",
+          "prob_pct": "11.6",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "芦屋",
+          "race_no": "1",
+          "start_time": "08:45",
+          "combo": "1-2-3",
+          "actual_combo": "",
+          "ev": 0.86,
+          "has_ev": false,
+          "odds": "8.0",
+          "prob_pct": "10.8",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "三国",
+          "race_no": "1",
+          "start_time": "08:50",
+          "combo": "1-2-5",
+          "actual_combo": "",
+          "ev": 0.67,
+          "has_ev": false,
+          "odds": "6.5",
+          "prob_pct": "10.2",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "徳山",
+          "race_no": "1",
+          "start_time": "08:35",
+          "combo": "1-2-4",
+          "actual_combo": "",
+          "ev": 0.52,
+          "has_ev": false,
+          "odds": "5.9",
+          "prob_pct": "8.8",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "鳴門",
+          "race_no": "1",
+          "start_time": "08:40",
+          "combo": "1-3-5",
+          "actual_combo": "",
+          "ev": 0.87,
+          "has_ev": false,
+          "odds": "14.1",
+          "prob_pct": "6.2",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        }
+      ]
     }
   ],
   "prob_weekly_perfs": [
@@ -2959,7 +3121,83 @@ window.KYOTEI_DATA = {
       "date_str": "20270102",
       "date_label": "2027/01/02",
       "is_today": true,
-      "preds": []
+      "preds": [
+        {
+          "venue_name": "唐津",
+          "race_no": "1",
+          "start_time": "08:55",
+          "combo": "1-2-4",
+          "actual_combo": "",
+          "prob_pct": "11.6",
+          "top1_pct": "77",
+          "ev": 0.67,
+          "odds": "5.8",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "芦屋",
+          "race_no": "1",
+          "start_time": "08:45",
+          "combo": "1-2-3",
+          "actual_combo": "",
+          "prob_pct": "10.8",
+          "top1_pct": "74",
+          "ev": 0.86,
+          "odds": "8.0",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "三国",
+          "race_no": "1",
+          "start_time": "08:50",
+          "combo": "1-2-5",
+          "actual_combo": "",
+          "prob_pct": "10.2",
+          "top1_pct": "65",
+          "ev": 0.67,
+          "odds": "6.5",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "徳山",
+          "race_no": "1",
+          "start_time": "08:35",
+          "combo": "1-2-4",
+          "actual_combo": "",
+          "prob_pct": "8.8",
+          "top1_pct": "72",
+          "ev": 0.52,
+          "odds": "5.9",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "鳴門",
+          "race_no": "1",
+          "start_time": "08:40",
+          "combo": "1-3-5",
+          "actual_combo": "",
+          "prob_pct": "6.2",
+          "top1_pct": "71",
+          "ev": 0.87,
+          "odds": "14.1",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        }
+      ]
     }
   ],
   "proven_weekly_perfs": [
@@ -3920,7 +4158,83 @@ window.KYOTEI_DATA = {
       "date_str": "20270102",
       "date_label": "2027/01/02",
       "is_today": true,
-      "preds": []
+      "preds": [
+        {
+          "venue_name": "三国",
+          "race_no": "1",
+          "start_time": "08:50",
+          "combo": "1-2-5",
+          "n_bets": 6,
+          "actual_combo": "",
+          "prob_pct": "10.2",
+          "ev": 0.67,
+          "odds": "6.5",
+          "hit": "",
+          "payout": "0",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "鳴門",
+          "race_no": "1",
+          "start_time": "08:40",
+          "combo": "1-3-5",
+          "n_bets": 6,
+          "actual_combo": "",
+          "prob_pct": "6.2",
+          "ev": 0.87,
+          "odds": "14.1",
+          "hit": "",
+          "payout": "0",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "徳山",
+          "race_no": "1",
+          "start_time": "08:35",
+          "combo": "1-2-4",
+          "n_bets": 6,
+          "actual_combo": "",
+          "prob_pct": "8.8",
+          "ev": 0.52,
+          "odds": "5.9",
+          "hit": "",
+          "payout": "0",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "芦屋",
+          "race_no": "1",
+          "start_time": "08:45",
+          "combo": "1-2-3",
+          "n_bets": 6,
+          "actual_combo": "",
+          "prob_pct": "10.8",
+          "ev": 0.86,
+          "odds": "8.0",
+          "hit": "",
+          "payout": "0",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "唐津",
+          "race_no": "1",
+          "start_time": "08:55",
+          "combo": "1-2-4",
+          "n_bets": 6,
+          "actual_combo": "",
+          "prob_pct": "11.6",
+          "ev": 0.67,
+          "odds": "5.8",
+          "hit": "",
+          "payout": "0",
+          "final_odds": "",
+          "actual_ev": null
+        }
+      ]
     }
   ],
   "formation_weekly_perfs": [
@@ -4881,7 +5195,38 @@ window.KYOTEI_DATA = {
       "date_str": "20270102",
       "date_label": "2027/01/02",
       "is_today": true,
-      "preds": []
+      "preds": [
+        {
+          "venue_name": "三国",
+          "race_no": "1",
+          "start_time": "08:50",
+          "combo": "1-5-4",
+          "n_bets": 1,
+          "actual_combo": "",
+          "prob_pct": "7.2",
+          "ev": 1.53,
+          "odds": "21.2",
+          "hit": "",
+          "payout": "0",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "唐津",
+          "race_no": "1",
+          "start_time": "08:55",
+          "combo": "1-5-2",
+          "n_bets": 2,
+          "actual_combo": "",
+          "prob_pct": "5.4",
+          "ev": 1.37,
+          "odds": "25.5",
+          "hit": "",
+          "payout": "0",
+          "final_odds": "",
+          "actual_ev": null
+        }
+      ]
     }
   ],
   "multi_ev_weekly_perfs": [
@@ -5842,7 +6187,38 @@ window.KYOTEI_DATA = {
       "date_str": "20270102",
       "date_label": "2027/01/02",
       "is_today": true,
-      "preds": []
+      "preds": [
+        {
+          "venue_name": "三国",
+          "race_no": "1",
+          "start_time": "08:50",
+          "combo": "1-5-4",
+          "n_bets": 1,
+          "actual_combo": "",
+          "prob_pct": "7.2",
+          "ev": 1.53,
+          "odds": "21.2",
+          "hit": "",
+          "payout": "0",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "唐津",
+          "race_no": "1",
+          "start_time": "08:55",
+          "combo": "1-5-2",
+          "n_bets": 2,
+          "actual_combo": "",
+          "prob_pct": "5.4",
+          "ev": 1.37,
+          "odds": "25.5",
+          "hit": "",
+          "payout": "0",
+          "final_odds": "",
+          "actual_ev": null
+        }
+      ]
     }
   ],
   "cap_weekly_perfs": [
