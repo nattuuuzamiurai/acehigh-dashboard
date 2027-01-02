@@ -714,5 +714,25 @@
         "url": "https://www.kucoin.com/news/flash/flop-testnet-ai-workload-hits-daily-high-settlement-success-rate-exceeds-97"
       }
     ]
+  },
+  {
+    "id": "flop-20270102-1805",
+    "ts": "2027-01-02T18:05:00+09:00",
+    "title": "マイナー2,042人へ手数料差額を返金、ノードも高速化",
+    "body": "Arthur Hayesが2027年1月1日、テストネットで手数料が採掘収益を上回ったマイナー2,042人に対し、過去4日間の損失分として計約1,760万テストFLOPを返金したと発表しました。12月以降断続的に再発している手数料急騰バグが年末年始も解消されていないことを示す内容です。前日の12月31日にはバリデーターノードアップグレード(v0.1.925)も公開され、ブロック提案速度を約55〜63%改善しブロック時間を約1秒に近づけるとともに、再同期時のメモリクラッシュ対策を追加しています。適格条件・スナップショット日・請求方法は依然未発表のままです。",
+    "links": [
+      {
+        "label": "KuCoin News: Arthur Hayes Refunds 2,042 Flop Testnet Miners",
+        "url": "https://www.kucoin.com/news/flash/arthur-hayes-refunds-2042-flop-testnet-miners-a-total-of-17-6m-flop-tokens"
+      },
+      {
+        "label": "ChainCatcher: Flop Labs fee difference refund",
+        "url": "https://www.chaincatcher.com/en/article/2316730"
+      },
+      {
+        "label": "CoinGabbar: Flop Labs Validator Upgrade block speed",
+        "url": "https://www.coingabbar.com/en/flop-labs-validator-upgrade-testnet-block-speed"
+      }
+    ]
   }
 ]
