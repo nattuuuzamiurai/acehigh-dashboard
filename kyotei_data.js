@@ -1,5 +1,5 @@
 window.KYOTEI_DATA = {
-  "updated": "2027-01-02 21:01",
+  "updated": "2027-01-02 21:30",
   "today_label": "2027年1月2日",
   "pred_date": "2027/01/02",
   "pred_is_today": true,
@@ -4514,28 +4514,28 @@ window.KYOTEI_DATA = {
       "is_current": true,
       "perf": {
         "1.15": {
-          "bets": 658,
+          "bets": 662,
           "hits": 14,
           "hit_rate": 2.1,
-          "invested": 65800,
+          "invested": 66200,
           "returned": 31020,
-          "roi": -52.9
+          "roi": -53.1
         },
         "1.2": {
-          "bets": 625,
+          "bets": 629,
           "hits": 13,
           "hit_rate": 2.1,
-          "invested": 62500,
+          "invested": 62900,
           "returned": 29110,
-          "roi": -53.4
+          "roi": -53.7
         },
         "1.3": {
-          "bets": 563,
+          "bets": 567,
           "hits": 10,
           "hit_rate": 1.8,
-          "invested": 56300,
+          "invested": 56700,
           "returned": 21870,
-          "roi": -61.2
+          "roi": -61.4
         }
       }
     },
@@ -5868,6 +5868,21 @@ window.KYOTEI_DATA = {
           "actual_ev": null
         },
         {
+          "venue_name": "大村",
+          "race_no": "10",
+          "start_time": "21:51",
+          "combo": "1-4-2",
+          "actual_combo": "",
+          "ev": 1.0,
+          "has_ev": false,
+          "odds": "9.1",
+          "prob_pct": "11.0",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
           "venue_name": "徳山",
           "race_no": "3",
           "start_time": "09:27",
@@ -6528,6 +6543,21 @@ window.KYOTEI_DATA = {
           "actual_ev": null
         },
         {
+          "venue_name": "大村",
+          "race_no": "9",
+          "start_time": "21:25",
+          "combo": "1-3-2",
+          "actual_combo": "",
+          "ev": 0.28,
+          "has_ev": false,
+          "odds": "3.2",
+          "prob_pct": "8.7",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
           "venue_name": "宮島",
           "race_no": "3",
           "start_time": "11:04",
@@ -7046,21 +7076,6 @@ window.KYOTEI_DATA = {
           "ev": 0.0,
           "has_ev": false,
           "odds": "",
-          "prob_pct": "7.1",
-          "hit": "",
-          "payout": "",
-          "final_odds": "",
-          "actual_ev": null
-        },
-        {
-          "venue_name": "大村",
-          "race_no": "9",
-          "start_time": "21:25",
-          "combo": "1-3-4",
-          "actual_combo": "",
-          "ev": 0.6,
-          "has_ev": false,
-          "odds": "8.4",
           "prob_pct": "7.1",
           "hit": "",
           "payout": "",
@@ -10206,6 +10221,21 @@ window.KYOTEI_DATA = {
           "actual_ev": null
         },
         {
+          "venue_name": "大村",
+          "race_no": "9",
+          "start_time": "21:25",
+          "combo": "1-3-2",
+          "actual_combo": "",
+          "prob_pct": "8.7",
+          "top1_pct": "64",
+          "ev": 0.28,
+          "odds": "3.2",
+          "hit": "",
+          "payout": "",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
           "venue_name": "津",
           "race_no": "10",
           "start_time": "14:57",
@@ -10472,21 +10502,6 @@ window.KYOTEI_DATA = {
           "odds": "14.4",
           "hit": "0",
           "payout": "0",
-          "final_odds": "",
-          "actual_ev": null
-        },
-        {
-          "venue_name": "大村",
-          "race_no": "9",
-          "start_time": "21:25",
-          "combo": "1-3-4",
-          "actual_combo": "",
-          "prob_pct": "7.1",
-          "top1_pct": "64",
-          "ev": 0.6,
-          "odds": "8.4",
-          "hit": "",
-          "payout": "",
           "final_odds": "",
           "actual_ev": null
         },
@@ -14742,6 +14757,21 @@ window.KYOTEI_DATA = {
         },
         {
           "venue_name": "大村",
+          "race_no": "10",
+          "start_time": "21:51",
+          "combo": "1-4-2",
+          "n_bets": 6,
+          "actual_combo": "",
+          "prob_pct": "11.0",
+          "ev": 1.0,
+          "odds": "9.1",
+          "hit": "",
+          "payout": "0",
+          "final_odds": "",
+          "actual_ev": null
+        },
+        {
+          "venue_name": "大村",
           "race_no": "2",
           "start_time": "18:08",
           "combo": "1-2-4",
@@ -14849,12 +14879,12 @@ window.KYOTEI_DATA = {
           "venue_name": "大村",
           "race_no": "9",
           "start_time": "21:25",
-          "combo": "1-3-4",
-          "n_bets": 6,
+          "combo": "1-3-2",
+          "n_bets": 12,
           "actual_combo": "",
-          "prob_pct": "7.1",
-          "ev": 0.6,
-          "odds": "8.4",
+          "prob_pct": "8.7",
+          "ev": 0.28,
+          "odds": "3.2",
           "hit": "",
           "payout": "0",
           "final_odds": "",
